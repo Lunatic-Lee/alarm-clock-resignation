@@ -9,6 +9,8 @@ ENTRY = (
     "a rooster. He has no snooze button."
 )
 
+assert len(ENTRY) <= 199 and not ENTRY.endswith("\n"), "entry must be <=199 chars with no trailing newline"
+
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
